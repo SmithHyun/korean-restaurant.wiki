@@ -8,7 +8,10 @@ Welcome to the korean-restaurant wiki!
 
 3. Bootstrap installation   
    npm install --save bootstrap   
-   Reference: https://create-react-app.dev/docs/adding-bootstrap/   
+   Ref.: https://create-react-app.dev/docs/adding-bootstrap/   
 
-4. Node-sass installation for Using a Custom Theme   
+4. reactstrap installation    
+   npm install --save reactstrap
+
+5. Node-sass installation for Using a Custom Theme   
    npm install --save node-sass   
