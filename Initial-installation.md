@@ -16,7 +16,5 @@ Welcome to the korean-restaurant wiki!
 5. Node-sass installation for Using a Custom Theme   
    npm install --save node-sass   
 
-
 6. [backend] Mongodb installation for Using MongoDB    
    npm install --save mongodb    
-
