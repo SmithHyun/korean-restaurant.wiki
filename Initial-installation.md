@@ -17,6 +17,6 @@ Welcome to the korean-restaurant wiki!
    npm install --save node-sass   
 
 
-6. Mongodb installation for Using MongoDB    
+6. [backend] Mongodb installation for Using MongoDB    
    npm install --save mongodb    
 
